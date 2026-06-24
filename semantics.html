@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Semantic Elements - HTML Docs Wiki</title>
+    <link rel="stylesheet" href="assets/Styles/style.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="logo">HTML Docs</a>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search documentation...">
+                    <kbd class="search-shortcut">⌘K</kbd>
+                </div>
+            </div>
+            
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Guide</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+                <button class="btn-contribute">Contribute</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-layout">
+        
+        <aside class="sidebar-left">
+            <div class="sidebar-brand">
+                <span class="brand-title">REFERENCE</span>
+                <span class="brand-version">v2.1.0</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><span class="menu-icon">ℹ️</span> Introduction</a></li>
+                <li><a href="elements.html"><span class="menu-icon">🧱</span> Elements</a></li>
+                <li><a href="attributes.html"><span class="menu-icon">📄</span> Attributes</a></li>
+                <li><a href="tables.html"><span class="menu-icon">📊</span> Tables</a></li>
+                <li><a href="forms.html"><span class="menu-icon">📝</span> Forms</a></li>
+                <li class="active"><a href="semantics.html"><span class="menu-icon">📁</span> Semantics</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <nav class="breadcrumbs">
+                <a href="index.html">Home</a> &gt; <a href="#">Core Reference</a> &gt; <span class="current">Semantics</span>
+            </nav>
+
+            <h1 id="overview">Semantic HTML</h1>
+            
+            <p class="description">
+                A semantic element clearly describes its meaning to both the browser and the developer. Elements like <code class="inline-code">&lt;div&gt;</code> and <code class="inline-code">&lt;span&gt;</code> are non-semantic because they tell nothing about their content. In contrast, elements like <code class="inline-code">&lt;header&gt;</code>, <code class="inline-code">&lt;article&gt;</code>, and <code class="inline-code">&lt;footer&gt;</code> are semantic.
+            </p>
+
+            <div class="section-header" id="layout-elements">
+                <h2>Structure & Layout Elements</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                HTML5 offers specific tags to define different parts of a web page layout. Instead of nesting endless generic container divisions, you can explicitly state the purpose of each section to create a highly readable skeleton.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;header&gt;</span>Defines a header for a document or a section<span class="code-tag">&lt;/header&gt;</span>
+<span class="code-tag">&lt;nav&gt;</span>Defines a set of navigation links<span class="code-tag">&lt;/nav&gt;</span>
+<span class="code-tag">&lt;main&gt;</span>Specifies the main content of a document<span class="code-tag">&lt;/main&gt;</span>
+<span class="code-tag">&lt;aside&gt;</span>Defines content aside from the page content (like a sidebar)<span class="code-tag">&lt;/aside&gt;</span>
+<span class="code-tag">&lt;footer&gt;</span>Defines a footer for a document or a section<span class="code-tag">&lt;/footer&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="section-article">
+                <h2>Section vs Article</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                Distinguishing between <code class="inline-code">&lt;section&gt;</code> and <code class="inline-code">&lt;article&gt;</code> is one of the most common challenges in semantic markup. An <code class="inline-code">&lt;article&gt;</code> is an independent, self-contained piece of content (e.g., a forum post or a blog entry). A <code class="inline-code">&lt;section&gt;</code> defines a thematic grouping of content, typically with a heading.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;section</span> <span class="code-attr">id</span>=<span class="code-val">"blog-feed"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;h2&gt;</span>Latest Updates<span class="code-tag">&lt;/h2&gt;</span>
+  
+  <span class="code-tag">&lt;article&gt;</span>
+    <span class="code-tag">&lt;h3&gt;</span>Learning Semantic HTML<span class="code-tag">&lt;/h3&gt;</span>
+    <span class="code-tag">&lt;p&gt;</span>This independent post explains HTML5 layouts...<span class="code-tag">&lt;/p&gt;</span>
+  <span class="code-tag">&lt;/article&gt;</span>
+<span class="code-section">&lt;/section&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="benefits">
+                <h2>Why Semantics Matter</h2>
+            </div>
+            <p class="description">
+                Writing semantic HTML provides major advantages for modern web development:
+                <br>• <strong>Accessibility:</strong> Screen readers and assistive technologies use these tags to help visually impaired users navigate the page efficiently.
+                <br>• <strong>SEO Optimization:</strong> Search engines like Google crawl your content better, understanding what parts of the page represent the core information.
+                <br>• <strong>Code Maintainability:</strong> Clean, descriptive tags make the codebase significantly easier to read and update for engineering teams.
+            </p>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="widget toc-widget">
+                <h3>ON THIS PAGE</h3>
+                <ul class="toc-links">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#layout-elements">Layout Elements</a></li>
+                    <li><a href="#section-article">Section vs Article</a></li>
+                    <li><a href="#benefits">Why Semantics Matter</a></li>
+                </ul>
+            </div>
+
+            <div class="widget contributors-widget">
+                <h3>CONTRIBUTORS</h3>
+                <ul class="contributors-list">
+                    <li>
+                        <img src="assets/Images/pedro.png" alt="Pedro Fischer" class="avatar">
+                        <div class="contributor-info">
+                            <span class="name">Pedro Fischer</span>
+                            <span class="role">Lead Tech Writer</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 HTML Docs Wiki. Made by El Bedro Producitons.</p>
+        </div>
+    </footer>
+    <script src="assets/Scripts/main.js"></script>
+</body>
+</html>

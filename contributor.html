@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarah Chen (Profile) - HTML Docs Wiki</title>
+    <link rel="stylesheet" href="assets/Styles/style.css">
+    <link rel="stylesheet" href="assets/Styles/profile.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="logo">HTML Docs</a>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search documentation...">
+                    <kbd class="search-shortcut">⌘K</kbd>
+                </div>
+            </div>
+            
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Guide</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#" style="color: var(--accent);">Community</a></li>
+                </ul>
+                <button class="btn-contribute">Contribute</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-layout">
+        
+        <aside class="sidebar-left">
+            <div class="sidebar-brand">
+                <span class="brand-title">REFERENCE</span>
+                <span class="brand-version">v2.1.0</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><span class="menu-icon">ℹ️</span> Introduction</a></li>
+                <li><a href="elements.html"><span class="menu-icon">🧱</span> Elements</a></li>
+                <li><a href="attributes.html"><span class="menu-icon">📄</span> Attributes</a></li>
+                <li><a href="tables.html"><span class="menu-icon">📊</span> Tables</a></li>
+                <li><a href="forms.html"><span class="menu-icon">📝</span> Forms</a></li>
+                <li><a href="semantics.html"><span class="menu-icon">📁</span> Semantics</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <nav class="breadcrumbs">
+                <a href="index.html">Home</a> &gt; <a href="#">Community</a> &gt; <span class="current">pedro-fischer</span>
+            </nav>
+
+            <div class="profile-hero">
+                <img src="assets/Images/pedro.png" alt="Pedro Fischer" class="profile-avatar">
+                <div class="profile-meta">
+                    <h1>Pedro Fischer</h1>
+                    <div class="profile-role">@il.pe_scatore • Lead Tech Writer</div>
+                    <p class="profile-bio">
+                        Fullstack developer and open-source enthusiast. Passionate about gaming, coding and music. Maintaining the core references here since day one.
+                    </p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value">1,248</div>
+                    <div class="stat-label">Total Edits</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">14</div>
+                    <div class="stat-label">Pages Created</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">4.9k</div>
+                    <div class="stat-label">Reputation</div>
+                </div>
+            </div>
+
+            <div class="section-header">
+                <h2>Recent Activity</h2>
+            </div>
+            
+            <div class="activity-list">
+                <div class="activity-item">
+                    <div class="activity-details">
+                        <p>Updated layout documentation and added structural code examples on <span><a href="semantics.html">Semantic HTML</a></span></p>
+                    </div>
+                    <div class="activity-time">2 hours ago</div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-details">
+                        <p>Fixed a broken link and updated the <code class="inline-code">colspan</code> rules in <span><a href="tables.html">HTML Tables</a></span></p>
+                    </div>
+                    <div class="activity-time">Yesterday</div>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-details">
+                        <p>Created the initial reference structure for <span><a href="forms.html">HTML Forms</a></span></p>
+                    </div>
+                    <div class="activity-time">3 days ago</div>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-details">
+                        <p>Approved 12 community merge requests regarding global <span><a href="attributes.html">Attributes</a></span></p>
+                    </div>
+                    <div class="activity-time">1 week ago</div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="widget">
+                <h3>EARNED BADGES</h3>
+                <div class="badge-grid">
+                    <div class="badge-pill">
+                        <span class="badge-icon">👑</span>
+                        <div class="badge-info">
+                            <span class="badge-name">Founding Member</span>
+                            <span class="badge-desc">Joined in early alpha</span>
+                        </div>
+                    </div>
+                    <div class="badge-pill">
+                        <span class="badge-icon">✍️</span>
+                        <div class="badge-info">
+                            <span class="badge-name">Gold Scribe</span>
+                            <span class="badge-desc">Over 1,000 document edits</span>
+                        </div>
+                    </div>
+                    <div class="badge-pill">
+                        <span class="badge-icon">🛡️</span>
+                        <div class="badge-info">
+                            <span class="badge-name">Wiki Moderator</span>
+                            <span class="badge-desc">Trusted content reviewer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3>META INFO</h3>
+                <ul class="toc-links" style="font-size: 0.85rem; line-height: 1.8;">
+                    <li><span style="color: var(--text-muted);">Joined:</span> October 2024</li>
+                    <li><span style="color: var(--text-muted);">Last Active:</span> Just now</li>
+                    <li><span style="color: var(--text-muted);">Permissions:</span> Admin, Editor</li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 HTML Docs Wiki. Built with passion for web developers.</p>
+        </div>
+    </footer>
+
+    <script src="assets/Scripts/main.js"></script>
+</body>
+</html>

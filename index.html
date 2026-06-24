@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - HTML Docs Wiki</title>
+    <link rel="stylesheet" href="assets/Styles/style.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="logo">HTML Docs</a>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search documentation...">
+                    <kbd class="search-shortcut">⌘K</kbd>
+                </div>
+            </div>
+            
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Guide</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+                <button class="btn-contribute">Contribute</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-layout">
+        
+        <aside class="sidebar-left">
+            <div class="sidebar-brand">
+                <span class="brand-title">REFERENCE</span>
+                <span class="brand-version">v2.1.0</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li class="active"><a href="index.html"><span class="menu-icon">ℹ️</span> Introduction</a></li>
+                <li><a href="elements.html"><span class="menu-icon">🧱</span> Elements</a></li>
+                <li><a href="attributes.html"><span class="menu-icon">📄</span> Attributes</a></li>
+                <li><a href="tables.html"><span class="menu-icon">📊</span> Tables</a></li>
+                <li><a href="forms.html"><span class="menu-icon">📝</span> Forms</a></li>
+                <li><a href="semantics.html"><span class="menu-icon">📁</span> Semantics</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <nav class="breadcrumbs">
+                <a href="index.html">Home</a> &gt; <span class="current">Introduction</span>
+            </nav>
+
+            <h1 id="welcome">The Open HTML Wiki</h1>
+            
+            <p class="description">
+                Welcome to <strong>HTML Docs</strong>, a modern, community-driven encyclopedia designed for web developers. This platform bridges the gap between structured learning and collaborative knowledge, offering real-time documentation with an ultra-modern aesthetic.
+            </p>
+
+            <div class="section-header" id="objective">
+                <h2>Our Mission</h2>
+            </div>
+            <p class="description">
+                Traditional documentation can sometimes feel rigid or outdated. Our objective is to build a space that combines the <strong>crystal-clear, structured path of W3Schools</strong> with the <strong>dynamic, community-powered soul of Fandom</strong>. Here, every developer can learn, edit, and improve the documentation in real time.
+            </p>
+
+            <div class="section-header" id="features">
+                <h2>Key Features</h2>
+            </div>
+            <p class="description">
+                Whether you are a beginner writing your first tag or a veteran double-checking an API specification, this wiki is tailored for your workflow:
+            </p>
+
+            <div class="code-block-wrapper" style="line-height: 1.8;">
+                <div class="code-lang-tag">CORE</div>
+                <div><span class="code-tag">📖 Structured Learning:</span> A seamless sidebar navigation to find elements instantly.</div>
+                <div><span class="code-attr">👥 Community Driven:</span> Edit pages, fix typos, and add interactive examples.</div>
+                <div><span class="code-val">⚡ Developer Focused:</span> Clean typography, dark mode by default, and instant code copying.</div>
+            </div>
+
+            <div class="section-header" id="get-started">
+                <h2>Get Started</h2>
+            </div>
+            <p class="description">
+                Ready to dive in? Jump straight into our interactive references to see how modern HTML5 structures web content. We recommend starting with our core element guide.
+            </p>
+            
+            <p>
+                <a href="elements.html" class="btn-contribute" style="display: inline-block; text-align: center;">Explore HTML Elements →</a>
+            </p>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="widget toc-widget">
+                <h3>ON THIS PAGE</h3>
+                <ul class="toc-links">
+                    <li><a href="#welcome">Welcome</a></li>
+                    <li><a href="#objective">Our Mission</a></li>
+                    <li><a href="#features">Key Features</a></li>
+                    <li><a href="#get-started">Get Started</a></li>
+                </ul>
+            </div>
+
+            <div class="widget contributors-widget">
+                <h3>CONTRIBUTORS</h3>
+                <ul class="contributors-list">
+                    <li>
+                        <img src="assets/Images/pedro.png" alt="Pedro Fischer" class="avatar">
+                        <div class="contributor-info">
+                            <span class="name">Pedro Fischer</span>
+                            <span class="role">Lead Tech Writer</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 HTML Docs Wiki. Made by El Bedro Producitons.</p>
+        </div>
+    </footer>
+
+    <script src="assets/Scripts/main.js"></script>
+</body>
+</html>

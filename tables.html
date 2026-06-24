@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables - HTML Docs Wiki</title>
+    <link rel="stylesheet" href="assets/Styles/style.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="logo">HTML Docs</a>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search documentation...">
+                    <kbd class="search-shortcut">⌘K</kbd>
+                </div>
+            </div>
+            
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Guide</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+                <button class="btn-contribute">Contribute</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-layout">
+        
+        <aside class="sidebar-left">
+            <div class="sidebar-brand">
+                <span class="brand-title">REFERENCE</span>
+                <span class="brand-version">v2.1.0</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><span class="menu-icon">ℹ️</span> Introduction</a></li>
+                <li><a href="elements.html"><span class="menu-icon">🧱</span> Elements</a></li>
+                <li><a href="attributes.html"><span class="menu-icon">📄</span> Attributes</a></li>
+                <li class="active"><a href="tables.html"><span class="menu-icon">📊</span> Tables</a></li>
+                <li><a href="forms.html"><span class="menu-icon">📝</span> Forms</a></li>
+                <li><a href="semantics.html"><span class="menu-icon">📁</span> Semantics</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <nav class="breadcrumbs">
+                <a href="index.html">Home</a> &gt; <a href="#">Core Reference</a> &gt; <span class="current">Tables</span>
+            </nav>
+
+            <h1 id="overview">HTML Tables</h1>
+            
+            <p class="description">
+                HTML tables allow web developers to arrange data into rows and columns. They are ideal for presenting structured grid data, such as financial reports, schedules, or statistical analysis. 
+            </p>
+
+            <div class="section-header" id="basic-structure">
+                <h2>Basic Table Structure</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                An HTML table is defined with the <code class="inline-code">&lt;table&gt;</code> tag. Inside, each table row is defined with the <code class="inline-code">&lt;tr&gt;</code> tag, and each data cell is defined with the <code class="inline-code">&lt;td&gt;</code> tag.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;table&gt;</span>
+  <span class="code-tag">&lt;tr&gt;</span>
+    <span class="code-tag">&lt;td&gt;</span>Row 1, Cell 1<span class="code-tag">&lt;/td&gt;</span>
+    <span class="code-tag">&lt;td&gt;</span>Row 1, Cell 2<span class="code-tag">&lt;/td&gt;</span>
+  <span class="code-tag">&lt;/tr&gt;</span>
+  <span class="code-tag">&lt;tr&gt;</span>
+    <span class="code-tag">&lt;td&gt;</span>Row 2, Cell 1<span class="code-tag">&lt;/td&gt;</span>
+    <span class="code-tag">&lt;td&gt;</span>Row 2, Cell 2<span class="code-tag">&lt;/td&gt;</span>
+  <span class="code-tag">&lt;/tr&gt;</span>
+<span class="code-tag">&lt;/table&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="headers">
+                <h2>Table Headers</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                To make your tables accessible and well-structured, use the <code class="inline-code">&lt;th&gt;</code> tag for header cells instead of standard data cells. By default, browsers render header text as bold and centered.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;table&gt;</span>
+  <span class="code-tag">&lt;tr&gt;</span>
+    <span class="code-tag">&lt;th&gt;</span>Item Name<span class="code-tag">&lt;/th&gt;</span>
+    <span class="code-tag">&lt;th&gt;</span>Quantity<span class="code-tag">&lt;/th&gt;</span>
+  <span class="code-tag">&lt;/tr&gt;</span>
+  <span class="code-tag">&lt;tr&gt;</span>
+    <span class="code-tag">&lt;td&gt;</span>Web Camera<span class="code-tag">&lt;/td&gt;</span>
+    <span class="code-tag">&lt;td&gt;</span>22<span class="code-tag">&lt;/td&gt;</span>
+  <span class="code-tag">&lt;/tr&gt;</span>
+<span class="code-tag">&lt;/table&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="advanced">
+                <h2>Cell Span (Colspan & Rowspan)</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                To make a cell span across multiple columns, use the <code class="inline-code">colspan</code> attribute. To make a cell span across multiple rows, use the <code class="inline-code">rowspan</code> attribute.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;!-- This cell will stretch across 2 columns --&gt;</span>
+<span class="code-tag">&lt;td</span> <span class="code-attr">colspan</span>=<span class="code-val">"2"</span><span class="code-tag">&gt;</span>Merged Column Cell<span class="code-tag">&lt;/td&gt;</span>
+
+<span class="code-tag">&lt;!-- This cell will stretch across 3 rows --&gt;</span>
+<span class="code-tag">&lt;td</span> <span class="code-attr">rowspan</span>=<span class="code-val">"3"</span><span class="code-tag">&gt;</span>Merged Row Cell<span class="code-tag">&lt;/td&gt;</span></code></pre>
+            </div>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="widget toc-widget">
+                <h3>ON THIS PAGE</h3>
+                <ul class="toc-links">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#basic-structure">Basic Structure</a></li>
+                    <li><a href="#headers">Table Headers</a></li>
+                    <li><a href="#advanced">Colspan & Rowspan</a></li>
+                </ul>
+            </div>
+
+            <div class="widget contributors-widget">
+                <h3>CONTRIBUTORS</h3>
+                <ul class="contributors-list">
+                    <li>
+                        <img src="assets/Images/pedro.png" alt="Pedro Fischer" class="avatar">
+                        <div class="contributor-info">
+                            <span class="name">Pedro Fischer</span>
+                            <span class="role">Lead Tech Writer</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 HTML Docs Wiki. Made by El Bedro Producitons.</p>
+        </div>
+    </footer>
+
+    <script src="assets/scripts/main.js"></script>
+</body>
+</html>

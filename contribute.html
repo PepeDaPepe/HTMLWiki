@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit a Contribution - HTML Docs Wiki</title>
+    <link rel="stylesheet" href="assets/Styles/style.css">
+    <style>
+        /* Stili specifici per il modulo di contribuzione (Estraibili in un file contribute.css) */
+        .contribution-box {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-top: 1.5rem;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        .form-group label span {
+            color: var(--accent);
+        }
+        .form-control {
+            background-color: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 0.75rem;
+            color: var(--text-main);
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: border-color 0.2s;
+        }
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        select.form-control {
+            cursor: pointer;
+        }
+        textarea.form-control {
+            resize: vertical;
+            min-height: 150px;
+        }
+        .form-help {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+        }
+        .btn-submit-proposal {
+            background-color: var(--accent);
+            color: #0f172a;
+            border: none;
+            border-radius: 6px;
+            padding: 0.85rem 2rem;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: opacity 0.2s;
+            width: 100%;
+        }
+        .btn-submit-proposal:hover {
+            opacity: 0.9;
+        }
+        
+        /* Stili per la sidebar delle regole */
+        .rules-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .rules-list li {
+            font-size: 0.85rem;
+            line-height: 1.5;
+            color: #cbd5e1;
+        }
+        .rules-list strong {
+            color: var(--text-main);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="logo">HTML Docs</a>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search documentation...">
+                    <kbd class="search-shortcut">⌘K</kbd>
+                </div>
+            </div>
+            
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Guide</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+                <button class="btn-contribute" style="background-color: var(--border-color); color: var(--text-muted); cursor: default;">Contribute</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-layout">
+        
+        <aside class="sidebar-left">
+            <div class="sidebar-brand">
+                <span class="brand-title">REFERENCE</span>
+                <span class="brand-version">v2.1.0</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><span class="menu-icon">ℹ️</span> Introduction</a></li>
+                <li><a href="elements.html"><span class="menu-icon">🧱</span> Elements</a></li>
+                <li><a href="attributes.html"><span class="menu-icon">📄</span> Attributes</a></li>
+                <li><a href="tables.html"><span class="menu-icon">📊</span> Tables</a></li>
+                <li><a href="forms.html"><span class="menu-icon">📝</span> Forms</a></li>
+                <li><a href="semantics.html"><span class="menu-icon">📁</span> Semantics</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <nav class="breadcrumbs">
+                <a href="index.html">Home</a> &gt; <span class="current">Submit Contribution</span>
+            </nav>
+
+            <h1>Submit a Contribution</h1>
+            <p class="description">
+                Found a typo? Want to add a missing code snippet or propose a brand new documentation page? Fill out the form below to submit your pull request directly to our moderation team.
+            </p>
+
+            <div class="contribution-box">
+                <form action="#" method="POST">
+                    
+                    <div class="form-group">
+                        <label for="author-name">Username or GitHub Handle <span>*</span></label>
+                        <input type="text" id="author-name" class="form-control" placeholder="e.g. alex_rivera" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contribution-type">Type of Contribution <span>*</span></label>
+                        <select id="contribution-type" class="form-control" required>
+                            <option value="" disabled selected>Select an option...</option>
+                            <option value="typo">Fix a Typo / Grammar Error</option>
+                            <option value="code">Add / Improve Code Examples</option>
+                            <option value="content">Expand Existing Article</option>
+                            <option value="new-page">Propose a New Page</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="target-page">Target Documentation Page <span>*</span></label>
+                        <select id="target-page" class="form-control" required>
+                            <option value="" disabled selected>Select target page...</option>
+                            <option value="index">Introduction</option>
+                            <option value="elements">Elements</option>
+                            <option value="attributes">Attributes</option>
+                            <option value="tables">Tables</option>
+                            <option value="forms">Forms</option>
+                            <option value="semantics">Semantics</option>
+                            <option value="other">New / Other Topic</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="proposal-title">Brief Summary <span>*</span></label>
+                        <input type="text" id="proposal-title" class="form-control" placeholder="e.g., Added missing input types to Forms reference" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="proposal-content">Your Content / Code Changes <span>*</span></label>
+                        <textarea id="proposal-content" class="form-control" placeholder="Paste your modified HTML code, markdown, or detailed explanation here..." required></textarea>
+                        <div class="form-help">You can use standard Markdown structure inside this field.</div>
+                    </div>
+
+                    <button type="submit" class="btn-submit-proposal">Submit Pull Request</button>
+                </form>
+            </div>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="widget">
+                <h3>WIKI GUIDELINES</h3>
+                <ul class="rules-list">
+                    <li>
+                        <strong>1. Be Descriptive</strong>
+                        Make sure your changes are clear and easy to understand for beginners.
+                    </li>
+                    <li>
+                        <strong>2. Code Formatting</strong>
+                        Wrap your HTML tags using classes like <code class="inline-code">.code-tag</code> or <code class="inline-code">.code-attr</code> to match our syntax highlighter.
+                    </li>
+                    <li>
+                        <strong>3. Accuracy First</strong>
+                        Double check your technical facts with official W3C specifications before submitting.
+                    </li>
+                    <li>
+                        <strong>4. No Plagiarism</strong>
+                        Only submit original documentation or content that you own the rights to.
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="widget">
+                <h3>REVIEW PROCESS</h3>
+                <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.6;">
+                    Once submitted, your proposal goes into a verification queue. Senior editors like <a href="profile.html" style="color: var(--accent);">Sarah Chen</a> will review the code within 24 to 48 hours.
+                </p>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 HTML Docs Wiki. Built with passion for web developers.</p>
+        </div>
+    </footer>
+
+    <script src="assets/Scripts/main.js"></script>
+</body>
+</html>

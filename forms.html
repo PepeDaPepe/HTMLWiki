@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms - HTML Docs Wiki</title>
+    <link rel="stylesheet" href="assets/Styles/style.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="logo">HTML Docs</a>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search documentation...">
+                    <kbd class="search-shortcut">⌘K</kbd>
+                </div>
+            </div>
+            
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Guide</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+                <button class="btn-contribute">Contribute</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-layout">
+        
+        <aside class="sidebar-left">
+            <div class="sidebar-brand">
+                <span class="brand-title">REFERENCE</span>
+                <span class="brand-version">v2.1.0</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><span class="menu-icon">ℹ️</span> Introduction</a></li>
+                <li><a href="elements.html"><span class="menu-icon">🧱</span> Elements</a></li>
+                <li><a href="attributes.html"><span class="menu-icon">📄</span> Attributes</a></li>
+                <li><a href="tables.html"><span class="menu-icon">📊</span> Tables</a></li>
+                <li class="active"><a href="forms.html"><span class="menu-icon">📝</span> Forms</a></li>
+                <li><a href="semantics.html"><span class="menu-icon">📁</span> Semantics</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <nav class="breadcrumbs">
+                <a href="index.html">Home</a> &gt; <a href="#">Core Reference</a> &gt; <span class="current">Forms</span>
+            </nav>
+
+            <h1 id="overview">HTML Forms</h1>
+            
+            <p class="description">
+                HTML forms are required when you want to collect user input. Data entered into a form can be packaged and sent to a server for processing, making web applications interactive and dynamic.
+            </p>
+
+            <div class="section-header" id="form-element">
+                <h2>The Form Container</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                The <code class="inline-code">&lt;form&gt;</code> element acts as a container for different types of input elements. It uses the <code class="inline-code">action</code> attribute to define where the data goes, and the <code class="inline-code">method</code> attribute (usually GET or POST) to specify how data is sent.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;form</span> <span class="code-attr">action</span>=<span class="code-val">"/submit-form"</span> <span class="code-attr">method</span>=<span class="code-val">"POST"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;/form&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="input-types">
+                <h2>Input Types</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                The <code class="inline-code">&lt;input&gt;</code> element is the most versatile form element. By changing its <code class="inline-code">type</code> attribute, you can transform it into text fields, checkboxes, radio buttons, passwords, or email fields.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;input</span> <span class="code-attr">type</span>=<span class="code-val">"text"</span> <span class="code-attr">placeholder</span>=<span class="code-val">"Enter username"</span><span class="code-tag">&gt;</span>
+<span class="code-tag">&lt;input</span> <span class="code-attr">type</span>=<span class="code-val">"email"</span> <span class="code-attr">placeholder</span>=<span class="code-val">"Enter email"</span><span class="code-tag">&gt;</span>
+<span class="code-tag">&lt;input</span> <span class="code-attr">type</span>=<span class="code-val">"password"</span> <span class="code-attr">placeholder</span>=<span class="code-val">"Password"</span><span class="code-tag">&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="labels-buttons">
+                <h2>Labels & Buttons</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                The <code class="inline-code">&lt;label&gt;</code> element defines a caption for an input control. Linking them via the <code class="inline-code">for</code> and <code class="inline-code">id</code> attributes drastically improves accessibility. Finally, use a <code class="inline-code">&lt;button&gt;</code> with <code class="inline-code">type="submit"</code> to send the form.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;label</span> <span class="code-attr">for</span>=<span class="code-val">"user-email"</span><span class="code-tag">&gt;</span>Email Address:<span class="code-tag">&lt;/label&gt;</span>
+<span class="code-tag">&lt;input</span> <span class="code-attr">type</span>=<span class="code-val">"email"</span> <span class="code-attr">id</span>=<span class="code-val">"user-email"</span><span class="code-tag">&gt;</span>
+
+<span class="code-tag">&lt;button</span> <span class="code-attr">type</span>=<span class="code-val">"submit"</span><span class="code-tag">&gt;</span>Send Data<span class="code-tag">&lt;/button&gt;</span></code></pre>
+            </div>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="widget toc-widget">
+                <h3>ON THIS PAGE</h3>
+                <ul class="toc-links">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#form-element">The Form Container</a></li>
+                    <li><a href="#input-types">Input Types</a></li>
+                    <li><a href="#labels-buttons">Labels & Buttons</a></li>
+                </ul>
+            </div>
+
+            <div class="widget contributors-widget">
+                <h3>CONTRIBUTORS</h3>
+                <ul class="contributors-list">
+                    <li>
+                        <img src="assets/Images/pedro.png" alt="Pedro Fischer" class="avatar">
+                        <div class="contributor-info">
+                            <span class="name">Pedro Fischer</span>
+                            <span class="role">Lead Tech Writer</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 HTML Docs Wiki. Made by El Bedro Producitons.</p>
+        </div>
+    </footer>
+
+    <script src="assets/Scripts/main.js"></script>
+</body>
+</html>

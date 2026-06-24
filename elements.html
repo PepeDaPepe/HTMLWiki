@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Basic Elements - HTML Docs Wiki</title>
+    <link rel="stylesheet" href="assets/Styles/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="#" class="logo">HTML Docs</a>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search documentation...">
+                    <kbd class="search-shortcut">⌘K</kbd>
+                </div>
+            </div>
+
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#">Guide</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+                <button class="btn-contribute">Contribute</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-layout">
+
+        <aside class="sidebar-left">
+            <div class="sidebar-brand">
+                <span class="brand-title">REFERENCE</span>
+                <span class="brand-version">v2.1.0</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><span class="menu-icon">ℹ️</span> Introduction</a></li>
+                <li class="active"><a href="#"><span class="menu-icon">🧱</span> Elements</a></li>
+                <li><a href="attributes.html"><span class="menu-icon">📄</span> Attributes</a></li>
+                <li><a href="tables.html"><span class="menu-icon">📊</span> Tables</a></li>
+                <li><a href="forms.html"><span class="menu-icon">📝</span> Forms</a></li>
+                <li><a href="semantics.html"><span class="menu-icon">📁</span> Semantics</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <nav class="breadcrumbs">
+                <a href="#">Documentation</a> &gt; <a href="#">Core Reference</a> &gt; <span class="current">Basic
+                    Elements</span>
+            </nav>
+
+            <h1 id="introduction">HTML Basic Elements</h1>
+
+            <p class="description">
+                Every HTML document is built upon a tree of elements. An element is a component of the page, consisting
+                of a start tag, some content, and an end tag. Understanding these basic building blocks is essential for
+                creating well-structured web pages.
+            </p>
+
+            <div class="section-header" id="structure">
+                <h2>Document Structure</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                All HTML documents must start with a document type declaration: <code
+                    class="inline-code">&lt;!DOCTYPE html&gt;</code>. This informs the browser about the page type. The
+                actual document begins with <code class="inline-code">&lt;html&gt;</code> and ends with <code
+                    class="inline-code">&lt;/html&gt;</code>.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;!DOCTYPE</span> <span class="code-attr">html</span><span class="code-tag">&gt;</span>
+<span class="code-tag">&lt;html</span> <span class="code-attr">lang</span>=<span class="code-val">"en"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;head&gt;</span>
+    <span class="code-tag">&lt;meta</span> <span class="code-attr">charset</span>=<span class="code-val">"UTF-8"</span><span class="code-tag">&gt;</span>
+    <span class="code-tag">&lt;title&gt;</span>Page Title<span class="code-tag">&lt;/title&gt;</span>
+  <span class="code-tag">&lt;/head&gt;</span>
+  <span class="code-tag">&lt;body&gt;</span>
+    <span class="code-tag">&lt;/body&gt;</span>
+<span class="code-tag">&lt;/html&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="headings">
+                <h2>Headings & Paragraphs</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                Headings are defined with the <code class="inline-code">&lt;h1&gt;</code> to <code
+                    class="inline-code">&lt;h6&gt;</code> tags, where h1 defines the most important heading. Paragraphs
+                are defined with the <code class="inline-code">&lt;p&gt;</code> tag.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;h1&gt;</span>This is a major title<span class="code-tag">&lt;/h1&gt;</span>
+<span class="code-tag">&lt;h2&gt;</span>This is a sub-heading<span class="code-tag">&lt;/h2&gt;</span>
+<span class="code-tag">&lt;p&gt;</span>This is a clean, readable paragraph of text.<span class="code-tag">&lt;/p&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="links-images">
+                <h2>Links & Images</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                Links are defined with the <code class="inline-code">&lt;a&gt;</code> tag, using the <code
+                    class="inline-code">href</code> attribute for the destination URL. Images are embedded using the
+                <code class="inline-code">&lt;img&gt;</code> tag, which is self-closing and requires the <code
+                    class="inline-code">src</code> and <code class="inline-code">alt</code> attributes.
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;a</span> <span class="code-attr">href</span>=<span class="code-val">"https://w3schools.com"</span><span class="code-tag">&gt;</span>Visit W3Schools<span class="code-tag">&lt;/a&gt;</span>
+
+<span class="code-tag">&lt;img</span> <span class="code-attr">src</span>=<span class="code-val">"assets/Images/logo.png"</span> <span class="code-attr">alt</span>=<span class="code-val">"Project Logo"</span><span class="code-tag">&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="guidelines">
+                <h2>Element Guidelines</h2>
+            </div>
+            <p class="description">
+                Always ensure to close your tags properly. Nesting must follow a strict order (Last In, First Out).
+                Using semantic tags correctly not only improves SEO but also guarantees that accessibility tools can
+                read your website perfectly.
+            </p>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="widget toc-widget">
+                <h3>ON THIS PAGE</h3>
+                <ul class="toc-links">
+                    <li><a href="#introduction">Introduction</a></li>
+                    <li><a href="#structure">Document Structure</a></li>
+                    <li><a href="#headings">Headings & Paragraphs</a></li>
+                    <li><a href="#links-images">Links & Images</a></li>
+                    <li><a href="#guidelines">Element Guidelines</a></li>
+                </ul>
+            </div>
+
+            <div class="widget contributors-widget">
+                <h3>CONTRIBUTORS</h3>
+                <ul class="contributors-list">
+                    <li>
+                        <img src="assets/Images/pedro.png" alt="Pedro Fischer" class="avatar">
+                        <div class="contributor-info">
+                            <span class="name">Pedro Fischer</span>
+                            <span class="role">Lead Tech Writer</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 HTML Docs Wiki. Made by El Bedro Producitons.</p>
+        </div>
+    </footer>
+
+    <script src="assets/Scripts/main.js"></script>
+</body>
+
+</html>

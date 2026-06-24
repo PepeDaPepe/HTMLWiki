@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Attributes - HTML Docs Wiki</title>
+    <link rel="stylesheet" href="assets/Styles/style.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="logo">HTML Docs</a>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search documentation...">
+                    <kbd class="search-shortcut">⌘K</kbd>
+                </div>
+            </div>
+            
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Guide</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+                <button class="btn-contribute">Contribute</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-layout">
+        
+        <aside class="sidebar-left">
+            <div class="sidebar-brand">
+                <span class="brand-title">REFERENCE</span>
+                <span class="brand-version">v2.1.0</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><span class="menu-icon">ℹ️</span> Introduction</a></li>
+                <li><a href="elements.html"><span class="menu-icon">🧱</span> Elements</a></li>
+                <li class="active"><a href="attributes.html"><span class="menu-icon">📄</span> Attributes</a></li>
+                <li><a href="tables.html"><span class="menu-icon">📊</span> Tables</a></li>
+                <li><a href="forms.html"><span class="menu-icon">📝</span> Forms</a></li>
+                <li><a href="semantics.html"><span class="menu-icon">📁</span> Semantics</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <nav class="breadcrumbs">
+                <a href="index.html">Home</a> &gt; <a href="#">Core Reference</a> &gt; <span class="current">Attributes</span>
+            </nav>
+
+            <h1 id="overview">HTML Attributes</h1>
+            
+            <p class="description">
+                HTML attributes provide additional information about HTML elements. They are always specified in the <strong>start tag</strong> and usually come in name/value pairs like <code class="inline-code">name="value"</code>. Attributes help modify the behavior or appearance of an element.
+            </p>
+
+            <div class="section-header" id="rules">
+                <h2>Syntax Rules</h2>
+            </div>
+            <p class="description">
+                When working with attributes, keep these two golden rules in mind:
+                <br>1. All HTML elements can have attributes.
+                <br>2. Attribute values should always be enclosed in quotation marks (double quotes are the most common and standard practice).
+            </p>
+
+            <div class="section-header" id="common">
+                <h2>Common Attributes</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                Certain attributes are specific to certain tags. For instance, the <code class="inline-code">href</code> attribute is essential for links (<code class="inline-code">&lt;a&gt;</code>), while <code class="inline-code">src</code> and <code class="inline-code">alt</code> belong to images (<code class="inline-code">&lt;img&gt;</code>).
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;a</span> <span class="code-attr">href</span>=<span class="code-val">"https://github.com"</span> <span class="code-attr">target</span>=<span class="code-val">"_blank"</span><span class="code-tag">&gt;</span>Go to GitHub<span class="code-tag">&lt;/a&gt;</span>
+
+<span class="code-tag">&lt;img</span> <span class="code-attr">src</span>=<span class="code-val">"assets/Images/avatar.png"</span> <span class="code-attr">alt</span>=<span class="code-val">"User Profile Picture"</span><span class="code-tag">&gt;</span></code></pre>
+            </div>
+
+            <div class="section-header" id="global">
+                <h2>Global Attributes</h2>
+                <button class="btn-copy">
+                    <span class="copy-icon">📋</span> Copy Code
+                </button>
+            </div>
+            <p class="description">
+                Global attributes are attributes that can be used on <strong>any</strong> HTML element. The most frequent ones are <code class="inline-code">id</code> (a unique identifier), <code class="inline-code">class</code> (used to target elements with CSS), and <code class="inline-code">style</code> (for inline styling).
+            </p>
+
+            <div class="code-block-wrapper">
+                <div class="code-lang-tag">HTML</div>
+                <pre><code class="html-code"><span class="code-tag">&lt;div</span> <span class="code-attr">id</span>=<span class="code-val">"featured-card"</span> <span class="code-attr">class</span>=<span class="code-val">"card container"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;p</span> <span class="code-attr">style</span>=<span class="code-val">"color: #e34f26;"</span><span class="code-tag">&gt;</span>This text uses an inline style attribute.<span class="code-tag">&lt;/p&gt;</span>
+<span class="code-tag">&lt;/div&gt;</span></code></pre>
+            </div>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="widget toc-widget">
+                <h3>ON THIS PAGE</h3>
+                <ul class="toc-links">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#rules">Syntax Rules</a></li>
+                    <li><a href="#common">Common Attributes</a></li>
+                    <li><a href="#global">Global Attributes</a></li>
+                </ul>
+            </div>
+
+            <div class="widget contributors-widget">
+                <h3>CONTRIBUTORS</h3>
+                <ul class="contributors-list">
+                    <li>
+                        <img src="assets/Images/pedro.png" alt="Pedro Fischer" class="avatar">
+                        <div class="contributor-info">
+                            <span class="name">Pedro Fischer</span>
+                            <span class="role">Lead Tech Writer</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 HTML Docs Wiki. Made by El Bedro Producitons.</p>
+        </div>
+    </footer>
+
+    <script src="assets/Scripts/main.js"></script>
+</body>
+</html>
